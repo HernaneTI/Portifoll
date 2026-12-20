@@ -395,3 +395,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #16
 @media(max-height:680px){.intro-inner{padding:12px 0}.intro-mark{font-size:clamp(68px,12vw,112px);margin-bottom:12px}.intro-foot{margin-top:28px}.hero{padding-block:34px}}
 @media(max-width:620px){.portrait{max-width:290px}.whatsapp{width:54px;height:54px;right:14px;bottom:14px}}
 @media(prefers-reduced-motion:reduce){.whatsapp{transition:none}}
+
+/* Evita que o retrato fique abaixo da dobra no hero. */
+.portrait{align-self:start;margin-top:20px;}
+@media(max-width:620px){.portrait{margin-top:0}}
