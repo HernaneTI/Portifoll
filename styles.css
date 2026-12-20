@@ -380,3 +380,18 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #16
  .asset-detail-head{flex-direction:column}
 }
 
+
+
+/* Ajustes da abertura e contato flutuante */
+.intro{overflow-y:auto;padding:24px 0;}
+.intro-inner{padding:24px 0;}
+.hero{padding-block:clamp(38px,6vh,58px);}
+.portrait{max-width:320px;}
+.whatsapp{width:58px;height:58px;display:grid;place-items:center;box-sizing:border-box;padding:0;border:1px solid #51d49a;border-radius:50%;background:#13875f;color:#fff;box-shadow:0 8px 24px #050b1099;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;}
+.whatsapp svg{width:27px;height:27px;fill:currentColor;}
+.whatsapp span,.whatsapp b{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.whatsapp:hover,.whatsapp:focus-visible{transform:translateY(-3px);background:#16a875;box-shadow:0 11px 28px #050b10aa;}
+.whatsapp:focus-visible{outline:2px solid #e8eef5;outline-offset:4px;}
+@media(max-height:680px){.intro-inner{padding:12px 0}.intro-mark{font-size:clamp(68px,12vw,112px);margin-bottom:12px}.intro-foot{margin-top:28px}.hero{padding-block:34px}}
+@media(max-width:620px){.portrait{max-width:290px}.whatsapp{width:54px;height:54px;right:14px;bottom:14px}}
+@media(prefers-reduced-motion:reduce){.whatsapp{transition:none}}
