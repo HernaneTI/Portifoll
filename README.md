@@ -51,3 +51,8 @@ A área Grafana possui duas visões interativas: topologia de rede industrial (s
 - A Central de Documentação Técnica permite navegar por Infraestrutura, Redes, Estações e Periféricos, Monitoramento e Ambiente Industrial/OT.
 - Cada ativo demonstrativo abre uma ficha com identificação, finalidade, criticidade, parâmetros de referência, rotina de acompanhamento e procedimento inicial de diagnóstico.
 - Todos os ativos e parâmetros do catálogo são fictícios e não identificam equipamentos, endereços ou configurações de empregadores.
+
+
+## Painel de tráfego do GitHub
+
+Acompanhe as métricas agregadas disponíveis no [GitHub Insights → Traffic](https://github.com/HernaneTI/Portifoll/graphs/traffic). O GitHub mostra visitantes do repositório, páginas populares e referências na janela dos últimos 14 dias; os dados são atualizados periodicamente e usam UTC. Este painel não mede visitas da página publicada no GitHub Pages. O site não incorpora rastreador externo nem coleta dados de visitantes.
