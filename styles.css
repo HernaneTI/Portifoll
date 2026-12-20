@@ -399,3 +399,12 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #16
 /* Evita que o retrato fique abaixo da dobra no hero. */
 .portrait{align-self:start;margin-top:20px;}
 @media(max-width:620px){.portrait{margin-top:0}}
+
+
+/* Ícones discretos para a faixa de tecnologias. */
+.techline{overflow-x:auto;scrollbar-width:none;}
+.techline::-webkit-scrollbar{display:none;}
+.techline-list{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,26px);width:max-content;min-width:max-content;margin:auto;padding-inline:20px;}
+.tech-item{display:inline-flex;align-items:center;gap:8px;color:#b5c5ce;white-space:nowrap;font:9px var(--mono);letter-spacing:1px;}
+.tech-icon{display:block;width:17px;height:17px;flex:none;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+@media(max-width:620px){.techline-list{justify-content:flex-start;gap:17px;padding-inline:18px}.tech-item{font-size:8px}.tech-icon{width:16px;height:16px}}
